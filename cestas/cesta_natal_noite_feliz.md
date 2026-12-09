@@ -4,7 +4,7 @@ description: "Cesta Natal Noite Feliz - Cesta artesanal com entrega em Conselhei
 pageTitle: Cesta Natal em Conselheiro Lafaiete MG | Noite Feliz | Memorare Cestas
 tags: cesta
 type: Natal 2025
-price: R$ 260,00
+# price: R$ 260,00
 photo: Cesta Natal Noite Feliz - Conselheiro Lafaiete.webp
 layout: posts
 data: 15/12/2025

@@ -4,7 +4,7 @@ description: "Cesta Natal Gratidão - Cesta artesanal com entrega em Conselheiro
 pageTitle: Cesta Natal em Conselheiro Lafaiete MG | Gratidão | Memorare Cestas
 tags: cesta
 type: Natal 2025
-price: R$ 170,00
+# price: R$ 170,00
 photo: Cesta Natal Gratidao - Conselheiro Lafaiete.webp
 layout: posts
 data: 12/12/2025

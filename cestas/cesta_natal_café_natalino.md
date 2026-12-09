@@ -4,7 +4,7 @@ description: "Cesta Natal Café Natalino - Cesta artesanal com entrega em Consel
 pageTitle: Cesta Natal em Conselheiro Lafaiete MG | Café Natalino | Memorare Cestas
 tags: cesta
 type: Natal 2025
-price: R$ 240,00
+# price: R$ 240,00
 photo: Cesta Natal Cafe Natalino - Conselheiro Lafaiete.webp
 layout: posts
 data: 15/12/2025
