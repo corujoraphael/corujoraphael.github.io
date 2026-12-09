@@ -3,8 +3,8 @@ title: Cesta Natal Celebrar
 description: "Cesta Natal Celebrar - Cesta artesanal com entrega em Conselheiro Lafaiete MG. Memorare Cestas."
 pageTitle: Cesta Natal em Conselheiro Lafaiete MG | Celebrar | Memorare Cestas
 tags: cesta
-type: Natal 2025
-# price: R$ 299,00
+type: Natal 2026
+price: R$ 360,00
 photo: Cesta Natal Celebrar - Conselheiro Lafaiete.webp
 layout: posts
 data: 15/12/2025

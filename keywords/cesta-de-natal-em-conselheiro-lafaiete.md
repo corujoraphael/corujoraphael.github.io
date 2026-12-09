@@ -5,7 +5,7 @@ pageTitle: "Cesta de Natal em Conselheiro Lafaiete MG | A partir de R$ 170 | Mem
 description: "Cestas de Natal artesanais com panetone, Ferrero Rocher, espumante e cartão personalizado. Entrega em Conselheiro Lafaiete - MG. Peça pelo WhatsApp!"
 layout: "landing-seo.html"
 permalink: "/cesta-de-natal-em-conselheiro-lafaiete/"
-productType: "Natal 2025"
+productType: "Natal 2026"
 ---
 
 <p>Procurando <strong>cesta de Natal em Conselheiro Lafaiete</strong>? Na <strong>Memorare Cestas</strong> preparamos cestas natalinas artesanais a partir de <strong>R$ 170,00</strong>, com panetone, Ferrero Rocher, chocolates finos, canecas temáticas, espumante e cartão personalizado.</p>
